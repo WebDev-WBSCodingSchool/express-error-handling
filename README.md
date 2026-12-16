@@ -17,7 +17,7 @@ The API listens on `http://localhost:3000`. `GET /` returns `{"message":"Hello, 
 
 ## Environment variables
 
-The env files are optional. Each script loads its file when it exists:
+The env files are optional. Each script loads its file when it exists, and Node prints a short notice when it doesn't:
 
 | Script        | File                     |
 | ------------- | ------------------------ |
