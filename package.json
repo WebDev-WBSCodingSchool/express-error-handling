@@ -13,7 +13,6 @@
     "dev": "node --watch --conditions development src/app.ts",
     "prebuild": "rm -rf dist",
     "build": "tsc",
-    "prestart": "npm run build",
     "start": "node dist/app.js"
   },
   "keywords": [],
